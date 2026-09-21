@@ -1,6 +1,6 @@
 import React from 'react';
 import Image from 'next/image';
-import { Handshake, TrendingUp, Users } from 'lucide-react';
+
 
 export default function PowerOfSencirc() {
   return (

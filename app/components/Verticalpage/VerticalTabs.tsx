@@ -2,7 +2,7 @@
 
 import React, { useState } from 'react';
 import Image from 'next/image';
-import { CheckCircle2, Lightbulb, Users, Banknote, FileText, ArrowRight } from 'lucide-react';
+import { CheckCircle2, Lightbulb, Banknote, FileText, ArrowRight } from 'lucide-react';
 import Link from 'next/link';
 
 type TabType = 'saf' | 'efw' | 'rng';
@@ -37,7 +37,7 @@ const verticalsData = {
     partnershipText: 'The Sencirc – Novus Partnership Enables Pursuit Of Global SAF Project Development And Execution By Providing SAF One With',
     pillars: [
       { num: '01', title: 'Asset Management & Domain Expertise', icon: Lightbulb },
-      { num: '02', title: 'Industry Access', icon: (props: any) => <Image src="/homepage/partner.png" alt="Partner" width={65} height={65} className="object-contain" /> },
+      { num: '02', title: 'Industry Access', icon: () => <Image src="/homepage/partner.png" alt="Partner" width={65} height={65} className="object-contain" /> },
       { num: '03', title: 'Institutional Capital', icon: Banknote }
     ],
     footerText: 'SAF One, As A Platform, Works With Stakeholders Across The Value Chain To Take Projects From Planning To Fuel Production.'
@@ -146,7 +146,7 @@ export default function VerticalTabs() {
                   </div>
                 )}
                 <div className="flex flex-col items-center gap-1 md:gap-3">
-                  <img src={step.img} alt={`${activeData.label} Process Flow - ${step.label}`} className="w-[14vw] sm:w-[12vw] md:w-full max-w-[100px] h-auto object-contain" />
+                  <Image src={step.img} alt={`${activeData.label} Process Flow - ${step.label}`} width={100} height={100} className="w-[14vw] sm:w-[12vw] md:w-full max-w-[100px] h-auto object-contain" />
                   <span className="text-[10px] sm:text-[12px] md:text-[15px] font-bold text-[#1f3f49] text-center">{step.label}</span>
                 </div>
               </React.Fragment>

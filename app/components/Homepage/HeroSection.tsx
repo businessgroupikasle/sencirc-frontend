@@ -65,8 +65,8 @@ export default function HeroSection() {
           We invest in, build, and own companies that convert
         </div>
 
-        <h1 className="text-white text-4xl sm:text-5xl md:text-7xl lg:text-[80px] font-black tracking-tighter drop-shadow-[0_4px_4px_rgba(0,0,0,0.25)] leading-tight flex items-center flex-nowrap whitespace-nowrap">
-          Waste to&nbsp;<span className="text-[#6fc238]">{currentText}</span><span className="text-[#6fc238] animate-pulse font-light">|</span>
+        <h1 className="text-white text-4xl sm:text-5xl md:text-7xl lg:text-[80px] font-black tracking-tighter drop-shadow-[0_4px_4px_rgba(0,0,0,0.25)] leading-tight flex flex-wrap items-center">
+          Waste to&nbsp;<span className="text-[#6fc238] flex items-center">{currentText}<span className="text-[#6fc238] animate-pulse font-light ml-1">|</span></span>
         </h1>
       </div>
     </section>

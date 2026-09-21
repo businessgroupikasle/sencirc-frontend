@@ -77,7 +77,7 @@ export default function Footer() {
 
         {/* Bottom Bar */}
         <div className="border-t border-white/20 mt-16 pt-8 flex items-center justify-center text-xs md:text-sm text-gray-300 relative">
-          <p className="text-center w-full px-12">
+          <p className="text-center w-full px-4 md:px-12">
             &copy; {new Date().getFullYear()} Sencirc Holding Limited. All Rights Reserved. Website Developed by <span className="text-[#9cc442] font-medium">Ikaslé Business Group</span>
           </p>
           

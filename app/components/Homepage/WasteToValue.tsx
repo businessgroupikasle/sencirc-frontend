@@ -6,7 +6,7 @@ export default function WasteToValue() {
     <section className="w-full max-w-6xl mx-auto py-10 px-4 sm:px-6 lg:px-8 font-sans bg-white my-4">
 
       <h3 className="text-[#1f3f49] text-base sm:text-lg md:text-xl font-bold mb-8 tracking-tight text-center px-2">
-        Waste To Value Conversion Can Be Achieved Through Various Techonology And Process Pathways
+        Waste To Value Conversion Can Be Achieved Through Various Technology And Process Pathways
       </h3>
 
       <div className="relative w-full flex flex-col md:flex-row rounded-[30px] md:rounded-[200px] shadow-lg border border-gray-100 overflow-hidden min-h-[380px]">
