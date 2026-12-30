@@ -27,7 +27,7 @@ export default function Header() {
 
   const navLinks = [
     { name: 'VERTICALS & PORTFOLIO', href: '/vertical-portfolio' },
-    // { name: 'KNOWLEDGE HUB', href: '/knowledge-hub' },
+    { name: 'KNOWLEDGE HUB', href: '/knowledge-hub' },
     { name: 'OUR TEAM', href: '/our-team' },
     { name: 'CONTACT US', href: '/contact-us' },
   ];

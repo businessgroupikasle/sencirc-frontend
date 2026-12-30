@@ -55,7 +55,7 @@ export default function Footer() {
             <ul className="space-y-4">
               {[
                 { name: 'Verticals & Portfolio', href: '/vertical-portfolio' },
-                // { name: 'Knowledge Hub', href: '/knowledge-hub' },
+                { name: 'Knowledge Hub', href: '/knowledge-hub' },
                 { name: 'Our Team', href: '/our-team' }
               ].map((link) => (
                 <li key={link.name} className="flex items-center gap-2 text-gray-200 hover:text-white transition-colors">
